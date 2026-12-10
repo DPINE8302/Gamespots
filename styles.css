@@ -1,164 +1,27 @@
-:root {
-  --bg: #0d0d0f;
-  --card-bg: rgba(255, 255, 255, 0.05);
-  --accent: #00e0ff;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  background: var(--bg);
-  color: #fff;
-  font-family: system-ui, sans-serif;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-.app-header {
-  text-align: center;
-  padding: 1rem;
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-}
-
-.games-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 1rem;
-  flex: 1;
-}
-
-.game-card {
-  position: relative;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  background: var(--card-bg);
-  border-radius: 1rem;
-  padding: 1rem;
-  min-height: 160px;
-  text-decoration: none;
-  color: inherit;
-  overflow: hidden;
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  transition: transform 0.2s, border-color 0.2s;
-}
-
-.game-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--accent);
-  box-shadow: 0 0 15px var(--accent);
-}
-
-.game-card h2 {
-  z-index: 1;
-  font-size: 1rem;
-}
-
-.game-thumb {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2.5rem;
-  color: var(--accent);
-  opacity: 0.1;
-}
-
-.hero {
-  padding: 1rem;
-}
-
-.hero-card {
-  background: linear-gradient(135deg, var(--accent), #ff0099);
-  border-radius: 1.5rem;
-  padding: 2rem;
-  text-align: center;
-  margin: 0 0 1rem;
-  color: #fff;
-}
-
-.hero-card h2 {
-  font-size: 1.5rem;
-  margin-bottom: 0.5rem;
-}
-
-.games-section {
-  padding: 0 1rem 4rem;
-}
-
-.section-title {
-  margin-bottom: 0.5rem;
-  font-size: 1.1rem;
-}
-
-.bottom-nav {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(10px);
-  display: flex;
-  justify-content: space-around;
-  padding: 0.5rem 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.bottom-nav a {
-  color: #fff;
-  text-decoration: none;
-  font-size: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.25rem;
-}
-
-.bottom-nav .icon {
-  font-size: 1.2rem;
-}
-
-body.desktop .bottom-nav {
-  top: 0;
-  bottom: 0;
-  width: 80px;
-  flex-direction: column;
-  justify-content: flex-start;
-  padding-top: 1rem;
-  border-top: none;
-  border-right: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-body.desktop .bottom-nav a {
-  padding: 1rem 0;
-}
-
-body.desktop .app-header,
-body.desktop .hero,
-body.desktop .games-section {
-  margin-left: 80px;
-}
-
-body.desktop .games-section {
-  padding-bottom: 1rem;
-}
-
-body.desktop .games-grid {
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-}
-
-.game-card { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: .35rem; }
-.game-card small { color: #d3d9e4; z-index: 1; }
-.game-card:focus-visible, .bottom-nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.hero-card { background: linear-gradient(135deg, #04465b, #5c1658); }
-.games-grid { max-width: 1200px; }
-.bottom-nav { background: #17171d; }
+:root{color-scheme:dark;--bg:#101012;--surface:#1b1b1f;--ink:#f5f5f7;--muted:#b7b7be;--rule:#333337;--accent:#a3e5f7}
+*{box-sizing:border-box}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.45}
+.app-header,.hero,.games-section,.bottom-nav{width:min(100% - 40px,1100px);margin-inline:auto}
+.app-header{display:flex;align-items:center;min-height:64px;border-bottom:1px solid var(--rule)}
+.app-header h1{margin:0;font-size:15px;font-weight:650;letter-spacing:.02em}
+.hero{padding-block:clamp(20px,4vw,50px) clamp(24px,4vw,48px)}
+.hero-card{display:grid;align-content:end;min-height:clamp(240px,34vw,360px);padding:clamp(26px,5.5vw,74px);border-radius:clamp(19px,3vw,34px);background:radial-gradient(ellipse at 88% 15%,#21586d 0,transparent 45%),linear-gradient(145deg,#162733,#161d28 70%);border:1px solid #34505b}
+.hero-card p,.hero-card h2{margin:0}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.20em;color:var(--accent)}
+.hero-card h2{font-size:clamp(37px,6.8vw,83px);letter-spacing:-.068em;line-height:.99;margin-block:14px 13px;max-width:11ch}
+.hero-card p:last-child{color:#dae3eb;font-size:clamp(15px,2vw,19px)}
+.section-title{font-size:clamp(24px,3vw,34px);letter-spacing:-.045em;margin:0 0 16px}
+.games-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.game-card{position:relative;display:grid;align-content:end;min-height:156px;padding:22px;padding-right:50px;border:1px solid var(--rule);border-radius:21px;color:var(--ink);text-decoration:none;background:var(--surface);transition:transform .18s,border-color .18s,background .18s}
+.game-card:hover{transform:translateY(-3px);background:#242429;border-color:#5c6f77}
+.game-card:focus-visible,.bottom-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.game-card h2{margin:10px 0 3px;font-size:clamp(18px,2.3vw,25px);letter-spacing:-.04em;line-height:1.12}
+.game-card small{color:var(--muted);font-size:13px}
+.game-thumb{font-size:12px;letter-spacing:.08em;color:var(--accent);font-variant-numeric:tabular-nums}
+.card-arrow{position:absolute;top:16px;right:16px;border-radius:50%;display:grid;place-items:center;width:32px;height:32px;background:#313135;color:var(--ink)}
+.bottom-nav{display:flex;gap:20px;border-top:1px solid var(--rule);margin-top:34px;padding:9px 0 max(18px,env(safe-area-inset-bottom))}
+.bottom-nav a{display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none;font-size:14px}
+.bottom-nav a:hover{color:var(--ink)}
+@media(max-width:690px){.games-grid{grid-template-columns:1fr;gap:10px}.game-card{min-height:106px}.card-arrow{top:50%;transform:translateY(-50%)}.hero-card h2{max-width:12ch}}
+@media(prefers-reduced-motion:reduce){.game-card{transition:none}.game-card:hover{transform:none}}

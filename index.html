@@ -12,8 +12,9 @@
   </header>
   <section class="hero">
     <div class="hero-card">
-      <h2>Welcome to Game Center</h2>
-      <p>Three browser games. Pick one and play.</p>
+      <p class="eyebrow">WIQNNC_ / ARCADE</p>
+      <h2>Pick your next game.</h2>
+      <p>Three browser games, ready to play.</p>
     </div>
   </section>
   <main class="games-section" id="arcade">
@@ -23,16 +24,19 @@
         <div class="game-thumb" aria-hidden="true">01</div>
         <h2>Snakkyyy Game</h2>
         <small>Snake · Arcade</small>
+        <span class="card-arrow" aria-hidden="true">↗</span>
       </a>
       <a class="game-card" href="https://dpine8302.github.io/The-monopolyss/">
         <div class="game-thumb" aria-hidden="true">02</div>
         <h2>City Ledger</h2>
         <small>City building · Strategy</small>
+        <span class="card-arrow" aria-hidden="true">↗</span>
       </a>
       <a class="game-card" href="https://the-elite-game.vercel.app/">
         <div class="game-thumb" aria-hidden="true">03</div>
         <h2>The Elite</h2>
         <small>Life sim · Strategy</small>
+        <span class="card-arrow" aria-hidden="true">↗</span>
       </a>
     </div>
   </main>
@@ -40,13 +44,5 @@
     <a href="#home"><span class="label">Home</span></a>
     <a href="#arcade"><span class="label">Arcade</span></a>
   </nav>
-  <script>
-    function setDeviceClass() {
-      const desktop = window.matchMedia('(min-width: 768px)').matches;
-      document.body.classList.toggle('desktop', desktop);
-    }
-    window.addEventListener('resize', setDeviceClass);
-    setDeviceClass();
-  </script>
 </body>
 </html>
